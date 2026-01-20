@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paws & Preferences</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <h1>Paws & Preferences</h1>
+    <div id="cardContainer" class="card-container"></div>
+	
+    <div id="buttons" class="buttons">
+      <button id="dislikeBtn">Dislike ❌</button>
+      <button id="likeBtn">Like ❤️</button>
+    </div>
+	
+    <div id="summary" class="summary hidden">
+      <h2>You've liked <span id="likedCount"></span> cats!</h2>
+      <div id="likedCats" class="liked-cats"></div>
+    </div>
+	
+  </div>
+  
+  <div id="modal" class="modal hidden">
+  <span id="modalClose" class="modal-close">&times;</span>
+  <img id="modalImg" src="" alt="Cat">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
