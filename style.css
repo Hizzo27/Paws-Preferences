@@ -32,6 +32,7 @@ body {
   background-position: center;
   box-shadow: 0 10px 20px rgba(0,0,0,0.2);
   transition: transform 0.3s ease, opacity 0.3s ease;
+  overflow: hidden;
 }
 
 .buttons {
@@ -133,3 +134,5 @@ button:active {
 .hidden {
   display: none;
 }
+
+
